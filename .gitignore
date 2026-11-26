@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+bird_logs/
+*.tflite
+labels_en.txt
