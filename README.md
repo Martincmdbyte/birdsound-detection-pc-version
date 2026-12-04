@@ -31,3 +31,7 @@ I made a recording of myself whistling and used it as the **human sound**. I ran
 Both labels appeared in the top four together in 11 of the 126 mixed windows. The monitor can report several labels; in this test it never gave both target labels a high score in the same window. These counts describe overlapping windows from one playback experiment, not independent sightings or a general accuracy estimate.
 
 To repeat the test, change the optional `SESSION` setting before each run. It only labels the log. Normal listening starts immediately with no menu.
+
+## Version 2
+
+[v2/](v2/) adds a more careful version of the monitor next to this original, which stays unchanged. A label is confirmed only when it scores HIGH in 2 of the last 3 clips. Overlapping HIGH clips are joined into one detection with a start and end time. Each clip also gets an audio level check, and the monitor can analyse a WAV file as well as the microphone. A separate script re-scores logs from this original monitor using the same rule. Version 2 was written with help from an AI assistant. See the [version 2 README](v2/README.md) for the reasons behind each change, a test run, and its trade-offs.
